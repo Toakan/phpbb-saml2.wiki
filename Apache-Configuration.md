@@ -19,7 +19,7 @@ For setting up a Subdomain:
 ```
 
 
-For setting up a redirected subdirectory
+For setting up a redirected subdirectory:
 ```apacheconfig
 Alias /simplesaml "C:/inetpub/wwwroot/phpbb/simplesaml/www"
 
