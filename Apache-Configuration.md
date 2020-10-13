@@ -26,6 +26,6 @@ Alias /simplesaml "C:/inetpub/wwwroot/phpbb/simplesaml/www"
 <Directory "C:\inetpub\wwwroot\phpbb\simplesaml">
     AllowOverride All
 	Options all
-	Require ip 10.143.0.0/255.255.0.0
+	Require all granted
 </Directory>
 ```
